@@ -69,7 +69,7 @@ Connect to the WiFi network `TinyTalk-3M` (password `TinyTalking`) and open
 ## Project layout
 
 ```
-TinyTalk_S3/
+esp32s3tinytalk/
 ├── esp32s3tinytalk.ino - web UI + generation loop
 ├── llm.h / llm.cpp     - inference engine (from cardputer-ai)
 ├── dot_q4_pie.S        - PIE SIMD kernel (from cardputer-ai)

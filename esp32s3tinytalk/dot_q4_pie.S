@@ -1,3 +1,8 @@
+/* 
+ * Original SIMD kernel from cardputer-ai by therezor
+ * https://github.com/therezor/cardputer-ai
+ */
+
 // ESP32-S3 PIE (Processor Instruction Extensions) kernel for the v3 Q4_0
 // row-planar dot product against Q8_0-quantized activations.
 //

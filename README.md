@@ -60,7 +60,7 @@ What this port adds:
 3. Build & upload. The model (`tinytalk.h`, ~1.7 MB of Q4_0 weights) and the tokenizer
    (`tokenizer.h`) are embedded in the sketch - no SD card, no extra steps.
 
-### 3. Chat
+### Chat
 
 Connect to the WiFi network `TinyTalk-3M` (password `TinyTalking`) and open
 `http://192.168.4.1` in a browser. Type a message, press Send.
